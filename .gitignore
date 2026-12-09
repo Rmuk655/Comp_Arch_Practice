@@ -8,3 +8,14 @@
 graphify-out/
 .vscode/
 .tools/
+
+# Course documents kept locally only
+*.pdf
+*.docx
+Sir Notes/
+Comp Arch Syllabus.txt
+Comp Arch Important Resources.txt
+RIPES Codes.txt
+Test files/*.html
+Test files/*_files/
+*.s.s
